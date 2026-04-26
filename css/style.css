@@ -1,0 +1,342 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: EXO, sans-serif;
+}
+
+
+
+
+:root {
+    --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    --color-white: #fff;
+    --pruple-color: #7c3aed;
+    --color-gray-200: oklch(92.8%.006 264.531);
+    --color-gray-50: oklch(98.5% .002 247.839);
+    --color-gray-600: oklch(44.6% .03 256.802);
+    --color-violet-100: oklch(94.3% .029 294.588);
+    --color-purple-900: oklch(38.1% .176 304.987);
+    --color-purple-600: oklch(55.8% .288 302.321);
+    --color-amber-500: oklch(76.9% .188 70.08);
+    --color-fuchsia-500: oklch(66.7% .295 322.15);
+    --color-pink-600: oklch(59.2% .249 .584);
+    --color-indigo-600: oklch(51.1% .262 276.966);
+
+
+
+}
+
+
+/*background color*/
+.bg-pruple {
+    background-color: #7c3aed;
+}
+
+.bg-white {
+    background-color: var(--color-white);
+}
+
+.bg-gray {
+    background-color: var(--color-gray-50);
+}
+
+.bg-violet {
+    background-color: var(--color-violet-100);
+}
+
+.bg-footer {
+    background: var(--color-purple-900);
+}
+
+.gradient-text {
+    background: linear-gradient(90deg, #6c2bd9, oklch(76.9% 0.17337 64.355 / 0.788));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+.gradient-bg {
+    background: linear-gradient(90deg, #a22bd9, oklch(76.9% 0.17337 64.355 / 0.788));
+    
+}
+.pink-grandient {
+    width: 30px;
+    padding: 10px;
+    color: white;
+    border-radius: 10px;
+    background: linear-gradient(90deg, oklch(59.2% .249 .584), oklch(76.9% 0.17337 64.355 / 0.788));
+
+
+}
+.bg-blue{
+    background-color: oklch(51.1% .262 276.966) ;
+    color: white;
+    width: 40px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/*color*/
+.blue{
+    color: var(--color-indigo-600);
+}
+.pink {
+    color: var(--color-pink-600);
+}
+
+.white {
+    color: white;
+}
+
+.pruple-600 {
+    color: var(--color-purple-600);
+}
+
+.pruple {
+    color: var(--pruple-color);
+}
+
+.black {
+    color: black;
+}
+
+.text-gray-200 {
+    color: var(--color-gray-200);
+}
+
+.text-gray-600 {
+    color: var(--color-gray-600);
+}
+
+.bm {
+    border-bottom: 2px solid #6e33d3;
+}
+
+
+
+/*nav*/
+.navbar-nav .nav-link.active {
+    color: var(--pruple-color);
+    font-weight: 600;
+    border-bottom: 2px solid var(--pruple-color);
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--pruple-color);
+    border-bottom: 2px solid var(--pruple-color);
+
+}
+
+/*section hero*/
+section.section-hero {
+    background-image: linear-gradient(to right, #4e179ab9, #59168bcc), url(../image/hero-bg-img\ \(1\).png);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 150vh;
+}
+
+/*card*/
+.card img {
+    display: block;
+    height: 170px;
+
+    object-fit: cover;
+
+}
+
+.card {
+    box-shadow: 0 0 10px rgba(172, 171, 171, 0.63);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+
+/*section featured*/
+.Featured .top .one {
+
+    display: inline-block;
+    width: 70px;
+    height: 2px;
+    border-radius: 6px;
+    background: #7c3aed80;
+}
+
+.Featured .top .one {
+
+    display: inline-block;
+    width: 70px;
+    height: 2px;
+    border-radius: 6px;
+    background: #7c3aed9a;
+}
+
+.border {
+    border: 2px solid var(--pruple-color);
+
+}
+
+.person img {
+    width: 50px;
+    height: 40px;
+    border-radius: 160px;
+}
+
+.heart i {
+    color: rgb(59, 59, 59);
+    background-color: gainsboro;
+    width: 30px;
+    border-radius: 20px;
+}
+
+.heart i:hover {
+    color: red;
+
+}
+
+.add {
+    background: #7c3aed;
+    color: white;
+    padding: 5px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+.list {
+    background-color: oklch(62.7% .194 149.214);
+    color: white;
+    border-radius: 20px;
+    padding: 5px;
+    margin-top: 10px;
+}
+
+.drop {
+    background-color: oklch(66.6% .179 58.318);
+    color: white;
+    border-radius: 20px;
+    padding: 5px;
+    margin-top: 10px;
+}
+
+/*section say*/
+
+section.say .top .one {
+    display: inline-block;
+    width: 70px;
+    height: 2px;
+    border-radius: 6px;
+      background: linear-gradient(#a22bd9, oklch(76.9% 0.17337 64.355 / 0.897));
+
+}
+
+section.say .top .one {
+    display: inline-block;
+    width: 70px;
+    height: 4px;
+    border-radius: 6px;
+    margin-left: 3px;
+        background: linear-gradient(90deg, #a22bd99d, oklch(76.9% 0.17337 64.355 / 0.63));
+}
+
+/*section contact us*/
+section.contact-us {
+    background-image: url(../image/ChatGPT\ Image\ Apr\ 24\,\ 2026\,\ 09_13_03\ PM.png);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 50vh;
+
+}
+
+section.contact-us .top .one {
+    display: inline-block;
+    width: 70px;
+    height: 2px;
+    border-radius: 6px;
+    background: #7c3aed80;
+
+}
+
+section.contact-us .top .one {
+    display: inline-block;
+    width: 70px;
+    height: 2px;
+    border-radius: 6px;
+    background: #7c3aed80;
+
+}
+
+.contact-us .card {
+    border: 1px solid gainsboro;
+    border-radius: 20px;
+}
+
+.card.phone:hover {
+    border: 1px solid #7c3aed;
+
+}
+
+.card.phone i {
+    border-radius: 10px;
+    padding: 20px;
+    width: 50px;
+
+    color: white;
+    background: #6c2bd9;
+
+}
+
+.card.send i {
+    border-radius: 10px;
+    padding: 15px;
+    width: 50px;
+
+    color: white;
+    background: var(--color-purple-600);
+
+}
+
+.card.send:hover {
+    border: 1px solid var(--color-purple-600);
+}
+
+.card.location:hover {
+    border: 1px solid var(--color-fuchsia-500);
+}
+.card.comment:hover{
+    border:1px solid var(--color-indigo-600);
+}
+ 
+.form{
+    border: 1px solid var(--color-purple-600);
+    box-shadow: 0 0 10px rgba(136, 136, 136, 0.712);
+}
+
+input,select{
+    border: 1px solid var(--color-gray-200)
+}
+ img.silder{
+    width: 100px;
+    border-radius: 50px;
+    height: 100px;
+ }
+ /*help center*/
+ section.Help-Center .top .one{
+
+   display: inline-block;
+    width: 70px;
+    height: 2px;
+    border-radius: 6px;
+    background: #7c3aed80;
+}
